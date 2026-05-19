@@ -152,3 +152,17 @@ FRONTEND_URL=http://127.0.0.1:5173 node scripts/capture-screenshots.mjs
 ## Repository
 
 **https://github.com/lalitnayyar/vectordatabaseprototype**
+
+## Author & disclaimer
+
+**Author:** Lalit Nayyar  
+**Contact:** [lalitnayyar@gmail.com](mailto:lalitnayyar@gmail.com)  
+**Mentor:** Eddonner
+
+This project is for **educational and demonstration purposes only**—to learn RAG, vector search, and LLM orchestration. It is a **prototype**, not production software, and is provided **as-is** without warranty of any kind.
+
+- Do not deploy to production without your own security review, compliance checks, and hardening.
+- You are responsible for API keys, data you ingest, and any costs from third-party services (e.g. OpenAI).
+- Sample seed data is synthetic (Faker-generated) and must not be treated as real customer information.
+
+*Built with mentorship from Eddonner.*
